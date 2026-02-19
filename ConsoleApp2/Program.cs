@@ -79,6 +79,42 @@ namespace ConsoleApp2
 
 
 
+
+            //// ==================================================
+            //// Question 03 – if-else to switch
+            //// ==================================================
+
+            //char grade = 'A';
+
+            //// Traditional switch
+            //switch (grade)
+            //{
+            //    case 'A':
+            //        Console.WriteLine("Excellent");
+            //        break;
+            //    case 'B':
+            //        Console.WriteLine("Very Good");
+            //        break;
+            //    default:
+            //        Console.WriteLine("Fail");
+            //        break;
+            //}
+
+            //// Switch expression
+            //string gradeResult = grade switch
+            //{
+            //    'A' => "Excellent",
+            //    'B' => "Very Good",
+            //    _ => "Fail"
+            //};
+
+            //Console.WriteLine(gradeResult);
+
+            //Console.WriteLine("----------------------------------");
+
+
+
+
         }
     }
 }
