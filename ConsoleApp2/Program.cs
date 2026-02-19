@@ -129,6 +129,57 @@ namespace ConsoleApp2
 
 
 
+
+            // Question 05 – Password Validation
+ 
+
+            int attempts = 0;
+
+            do
+            {
+                Console.Write("Enter password: ");
+                string password = Console.ReadLine();
+                attempts++;
+
+                bool hasUpper = false;
+                bool hasDigit = false;
+                bool hasSpace = false;
+
+                // Check each character
+                foreach (char c in password)
+                {
+                    if (char.IsUpper(c)) hasUpper = true;
+                    if (char.IsDigit(c)) hasDigit = true;
+                    if (char.IsWhiteSpace(c)) hasSpace = true;
+                }
+
+                if (password.Length < 8)
+                    Console.WriteLine("Password must be at least 8 characters");
+
+                if (!hasUpper)
+                    Console.WriteLine("Password must contain an uppercase letter");
+
+                if (!hasDigit)
+                    Console.WriteLine("Password must contain a digit");
+
+                if (hasSpace)
+                    Console.WriteLine("Password must not contain spaces");
+
+                if (password.Length >= 8 && hasUpper && hasDigit && !hasSpace)
+                {
+                    Console.WriteLine("Password accepted!");
+                    break;
+                }
+
+            } while (attempts < 5);
+
+            if (attempts == 5)
+                Console.WriteLine("Account locked");
+
+            Console.WriteLine("----------------------------------");
+
+
+
         }
     }
 }
