@@ -36,6 +36,49 @@ namespace ConsoleApp2
             ////Console.WriteLine("Q1 - StringBuilder time: " + sw.ElapsedMilliseconds + " ms");
 
             ////Console.WriteLine("----------------------------------");
+            ///
+
+
+
+            //// Question 02 – Ticket Pricing System
+
+
+            //Console.Write("Enter age: ");
+            //int age = int.Parse(Console.ReadLine());
+
+            //Console.Write("Enter day of week (1-7): ");
+            //int day = int.Parse(Console.ReadLine());
+
+            //Console.Write("Do you have a student ID? (yes/no): ");
+            //string isStudent = Console.ReadLine().ToLower();
+
+            //double price = 0;
+
+            //// Base price based on age
+            //if (age < 5)
+            //    price = 0;
+            //else if (age <= 12)
+            //    price = 30;
+            //else if (age <= 59)
+            //    price = 50;
+            //else
+            //    price = 25;
+
+            //// Weekend surcharge
+            //if (price > 0 && (day == 6 || day == 7))
+            //    price += 10;
+
+            //// Student discount after surcharge
+            //if (price > 0 && isStudent == "yes")
+            //    price *= 0.8;
+
+            //Console.WriteLine("Final ticket price = " + price + " LE");
+
+            //Console.WriteLine("----------------------------------");
+
+
+
+
         }
     }
 }
