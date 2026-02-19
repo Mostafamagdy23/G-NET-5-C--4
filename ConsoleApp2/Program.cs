@@ -180,57 +180,57 @@ namespace ConsoleApp2
 
 
 
-            // Question 06 – Array Processing
-            // ==================================================
+            //// Question 06 – Array Processing
+            //// ==================================================
 
-            int[] scores = { 95, 45, 88, 30, 72, 60, 100, 39, 55 };
+            //int[] scores = { 95, 45, 88, 30, 72, 60, 100, 39, 55 };
 
-            // (a) Display failing scores
-            foreach (int s in scores)
-            {
-                if (s < 50)
-                    Console.WriteLine("Failing score: " + s);
-            }
+            //// (a) Display failing scores
+            //foreach (int s in scores)
+            //{
+            //    if (s < 50)
+            //        Console.WriteLine("Failing score: " + s);
+            //}
 
-            // (b) First score above 90
-            foreach (int s in scores)
-            {
-                if (s > 90)
-                {
-                    Console.WriteLine("First score above 90: " + s);
-                    break;
-                }
-            }
+            //// (b) First score above 90
+            //foreach (int s in scores)
+            //{
+            //    if (s > 90)
+            //    {
+            //        Console.WriteLine("First score above 90: " + s);
+            //        break;
+            //    }
+            //}
 
-            // (c) Average excluding scores below 40
-            int sum = 0, count = 0;
-            foreach (int s in scores)
-            {
-                if (s >= 40)
-                {
-                    sum += s;
-                    count++;
-                }
-            }
-            Console.WriteLine("Average = " + (sum / count));
+            //// (c) Average excluding scores below 40
+            //int sum = 0, count = 0;
+            //foreach (int s in scores)
+            //{
+            //    if (s >= 40)
+            //    {
+            //        sum += s;
+            //        count++;
+            //    }
+            //}
+            //Console.WriteLine("Average = " + (sum / count));
 
-            // (d) Grade ranges
-            int A = 0, B = 0, C = 0, D = 0, F = 0;
+            //// (d) Grade ranges
+            //int A = 0, B = 0, C = 0, D = 0, F = 0;
 
-            foreach (int s in scores)
-            {
-                if (s >= 90) A++;
-                else if (s >= 80) B++;
-                else if (s >= 70) C++;
-                else if (s >= 60) D++;
-                else F++;
-            }
+            //foreach (int s in scores)
+            //{
+            //    if (s >= 90) A++;
+            //    else if (s >= 80) B++;
+            //    else if (s >= 70) C++;
+            //    else if (s >= 60) D++;
+            //    else F++;
+            //}
 
-            Console.WriteLine("A: " + A);
-            Console.WriteLine("B: " + B);
-            Console.WriteLine("C: " + C);
-            Console.WriteLine("D: " + D);
-            Console.WriteLine("F: " + F);
+            //Console.WriteLine("A: " + A);
+            //Console.WriteLine("B: " + B);
+            //Console.WriteLine("C: " + C);
+            //Console.WriteLine("D: " + D);
+            //Console.WriteLine("F: " + F);
 
 
         }
