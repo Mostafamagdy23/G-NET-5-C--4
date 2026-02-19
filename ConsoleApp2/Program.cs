@@ -115,6 +115,20 @@ namespace ConsoleApp2
 
 
 
+
+            //// Question 04 – Ternary Operator
+
+
+            //int score = 65;
+
+            //// Ternary operator instead of if-else
+            //string result = score >= 50 ? "Pass" : "Fail";
+            //Console.WriteLine(result);
+
+            //Console.WriteLine("----------------------------------");
+
+
+
         }
     }
 }
