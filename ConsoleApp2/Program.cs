@@ -130,54 +130,107 @@ namespace ConsoleApp2
 
 
 
-            // Question 05 – Password Validation
- 
+            //// Question 05 – Password Validation
 
-            int attempts = 0;
 
-            do
+            //int attempts = 0;
+
+            //do
+            //{
+            //    Console.Write("Enter password: ");
+            //    string password = Console.ReadLine();
+            //    attempts++;
+
+            //    bool hasUpper = false;
+            //    bool hasDigit = false;
+            //    bool hasSpace = false;
+
+            //    // Check each character
+            //    foreach (char c in password)
+            //    {
+            //        if (char.IsUpper(c)) hasUpper = true;
+            //        if (char.IsDigit(c)) hasDigit = true;
+            //        if (char.IsWhiteSpace(c)) hasSpace = true;
+            //    }
+
+            //    if (password.Length < 8)
+            //        Console.WriteLine("Password must be at least 8 characters");
+
+            //    if (!hasUpper)
+            //        Console.WriteLine("Password must contain an uppercase letter");
+
+            //    if (!hasDigit)
+            //        Console.WriteLine("Password must contain a digit");
+
+            //    if (hasSpace)
+            //        Console.WriteLine("Password must not contain spaces");
+
+            //    if (password.Length >= 8 && hasUpper && hasDigit && !hasSpace)
+            //    {
+            //        Console.WriteLine("Password accepted!");
+            //        break;
+            //    }
+
+            //} while (attempts < 5);
+
+            //if (attempts == 5)
+            //    Console.WriteLine("Account locked");
+
+            //Console.WriteLine("----------------------------------");
+
+
+
+            // Question 06 – Array Processing
+            // ==================================================
+
+            int[] scores = { 95, 45, 88, 30, 72, 60, 100, 39, 55 };
+
+            // (a) Display failing scores
+            foreach (int s in scores)
             {
-                Console.Write("Enter password: ");
-                string password = Console.ReadLine();
-                attempts++;
+                if (s < 50)
+                    Console.WriteLine("Failing score: " + s);
+            }
 
-                bool hasUpper = false;
-                bool hasDigit = false;
-                bool hasSpace = false;
-
-                // Check each character
-                foreach (char c in password)
+            // (b) First score above 90
+            foreach (int s in scores)
+            {
+                if (s > 90)
                 {
-                    if (char.IsUpper(c)) hasUpper = true;
-                    if (char.IsDigit(c)) hasDigit = true;
-                    if (char.IsWhiteSpace(c)) hasSpace = true;
-                }
-
-                if (password.Length < 8)
-                    Console.WriteLine("Password must be at least 8 characters");
-
-                if (!hasUpper)
-                    Console.WriteLine("Password must contain an uppercase letter");
-
-                if (!hasDigit)
-                    Console.WriteLine("Password must contain a digit");
-
-                if (hasSpace)
-                    Console.WriteLine("Password must not contain spaces");
-
-                if (password.Length >= 8 && hasUpper && hasDigit && !hasSpace)
-                {
-                    Console.WriteLine("Password accepted!");
+                    Console.WriteLine("First score above 90: " + s);
                     break;
                 }
+            }
 
-            } while (attempts < 5);
+            // (c) Average excluding scores below 40
+            int sum = 0, count = 0;
+            foreach (int s in scores)
+            {
+                if (s >= 40)
+                {
+                    sum += s;
+                    count++;
+                }
+            }
+            Console.WriteLine("Average = " + (sum / count));
 
-            if (attempts == 5)
-                Console.WriteLine("Account locked");
+            // (d) Grade ranges
+            int A = 0, B = 0, C = 0, D = 0, F = 0;
 
-            Console.WriteLine("----------------------------------");
+            foreach (int s in scores)
+            {
+                if (s >= 90) A++;
+                else if (s >= 80) B++;
+                else if (s >= 70) C++;
+                else if (s >= 60) D++;
+                else F++;
+            }
 
+            Console.WriteLine("A: " + A);
+            Console.WriteLine("B: " + B);
+            Console.WriteLine("C: " + C);
+            Console.WriteLine("D: " + D);
+            Console.WriteLine("F: " + F);
 
 
         }
